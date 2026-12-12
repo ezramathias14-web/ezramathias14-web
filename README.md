@@ -1,90 +1,101 @@
-# Ezra
+<img src="./assets/header.svg" width="100%" alt="Ezra Mathias, developer. Builds web applications, browser games, interactive experiences and small experimental tools. A dot map of Indonesia marks Jakarta and Bromo, where some of the projects start." />
 
-I build web apps, browser games, and the occasional tool that solves one very specific problem.
-
-A lot of it starts close to home: a ticket gate at Bromo, a seat in the stands at GBK, a bus route across Jakarta, a hotel that grows city by city across Indonesia.
-
-<br>
-
-## Selected work
-
-### [TourPass](https://github.com/ezramathias14-web/tourpass)
-
-Ticketing for national parks and heritage sites, where every ticket is an ERC-721 token bound to the holder's NIK (Indonesian national ID number).
-
-The part I care about most is keeping identity off the chain. The server turns the NIK into a salted `bytes32` commitment, and only that commitment reaches the contract. At the gate, each QR code is an HMAC that changes every 15 seconds, so a screenshot is already stale by the time it gets shared. Resale happens inside the contract and is capped at the original price, with 5% going to a conservation fund. It runs in a local demo mode by default and can switch to real transactions on Polygon Amoy.
-
-<p>
-  <img src="https://raw.githubusercontent.com/ezramathias14-web/tourpass/main/docs/screenshots/01-explore.jpg" width="49%" alt="TourPass home page with a ticket search bar for destination, date and visitor count" />
-  <img src="https://raw.githubusercontent.com/ezramathias14-web/tourpass/main/docs/screenshots/04-loket-petugas.jpg" width="49%" alt="TourPass gate officer screen for scanning and verifying visitor tickets" />
+<p align="center">
+  <img src="./assets/typing.svg" alt="Rotating intro: Web Developer, Building Interactive Experiences, Game and Web Experiments, Turning Ideas into Working Software" />
 </p>
 
-<sub>React 19 · Vite · Tailwind CSS · Express · SQLite · Solidity · Hardhat · ethers</sub>
+<p align="center">
+  <a href="https://github.com/ezramathias14-web?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fezramathias14-web&query=%24.public_repos&label=PUBLIC%20REPOS&style=flat-square&labelColor=0e0f10&color=18191c" alt="Public repositories" /></a>
+  <a href="https://github.com/ezramathias14-web?tab=followers"><img src="https://img.shields.io/github/followers/ezramathias14-web?label=FOLLOWERS&style=flat-square&labelColor=0e0f10&color=18191c" alt="Followers" /></a>
+  <a href="https://ezramathias14-web.github.io/lootpasar/"><img src="https://img.shields.io/badge/LIVE-lootpasar-18191c?style=flat-square&labelColor=0e0f10" alt="LootPasar live demo" /></a>
+</p>
 
-### [GBK Arena Experience](https://github.com/ezramathias14-web/gbk-arena-experience)
+<br />
 
-Seat booking for football matches and concerts at Gelora Bung Karno, built around a Three.js model of the stadium. The events are made up; the stadium layout follows the real one.
+<img src="./assets/div-01.svg" width="100%" alt="01 About" />
 
-The backend is all Java. When you click somewhere on the 3D bowl, the server decides which stand you hit. The rule is geometric, and the same version of it lives in JavaScript and in Java. Seats are held for 10 minutes and released by a scheduled job. Optimistic locking prevents double booking. The QR code and the PDF e-ticket are both generated on the server.
+```ts
+const ezra = {
+  name:     "Ezra Mathias",
+  role:     "Developer",
+  builds:   ["web applications", "browser games",
+             "interactive experiences", "experimental tools"],
+  stack:    ["TypeScript", "React", "Java · Spring Boot", "Three.js", "SQLite"],
+  writesIn: ["Bahasa Indonesia", "English"],
+  onGitHub: "since Oct 2026",
+};
+```
 
-<sub>Java 17 · Spring Boot · Spring Security · Spring Data JPA · Thymeleaf · Three.js · H2 / PostgreSQL · Docker</sub>
+<img src="./assets/div-02.svg" width="100%" alt="02 Featured work" />
 
-### [Legends of Eldoria](https://github.com/ezramathias14-web/Legends-of-Eldoria)
+<a href="https://github.com/ezramathias14-web/tourpass">
+  <img src="./assets/feature-tourpass.svg" width="100%" alt="TourPass, a course project for Basic Blockchain Programming: tickets for national parks and heritage sites, each an ERC-721 token bound to the holder's NIK. The NIK becomes a salted bytes32 commitment and never goes on-chain, gate QR codes are HMACs that rotate every 15 seconds, and resale is capped at face value inside the contract. Built with React 19, Express, SQLite, Solidity and Hardhat on Polygon Amoy." />
+</a>
 
-A text RPG in Indonesian with D&D-style rules: 7 races, 8 classes, point-buy stats, and 30 branching main quests with three endings.
+<img src="./assets/div-03.svg" width="100%" alt="03 Built" />
 
-You type what your character does in plain Indonesian. A rules engine on the server works out what you meant, rolls the d20 against a DC, and writes the result as narration. The client never sends dice rolls, HP, or gold; the server owns all of them. That is also what makes 6-player rooms with server-checked turns possible.
+<p align="center">
+  <a href="https://github.com/ezramathias14-web/gbk-arena-experience"><img src="./assets/card-gbk.svg" width="49%" alt="GBK Arena Experience: seat booking at Gelora Bung Karno from a Three.js stadium model, with a Java Spring Boot backend for pricing, seat holds and QR and PDF e-tickets." /></a>
+  <a href="https://github.com/ezramathias14-web/Legends-of-Eldoria"><img src="./assets/card-eldoria.svg" width="49%" alt="Legends of Eldoria: a text RPG in Indonesian where a server-side rules engine interprets free-form actions, rolls the d20 and narrates. Up to six players per room. React, TypeScript, SQLite." /></a>
+  <a href="https://github.com/ezramathias14-web/Rantau"><img src="./assets/card-rantau.svg" width="49%" alt="Rantau: travel discovery across 303 destinations in 115 countries, with SQLite FTS5 search over 938 alternate and local names and a day-by-day trip planner. React, Bun, SQLite." /></a>
+  <a href="https://github.com/ezramathias14-web/JAKTRANS"><img src="./assets/card-jaktrans.svg" width="49%" alt="JAKTRANS: multimodal transit routing across TransJakarta, MRT, LRT and KRL from a GTFS-based graph engine, with live tracking over MQTT. React, Bun, mqtt.js." /></a>
+  <a href="https://github.com/ezramathias14-web/NOIR-Studio"><img src="./assets/card-noir.svg" width="49%" alt="NOIR Studio: a cinematic website for a fictional indie game studio, built as one self-contained HTML file. HTML, CSS, JavaScript." /></a>
+  <a href="https://ezramathias14-web.github.io/lootpasar/"><img src="./assets/card-lootpasar.svg" width="49%" alt="LootPasar, live demo: a static marketplace page for new and used gaming gear with sample listings. HTML, CSS, JavaScript." /></a>
+</p>
 
-<sub>React · TypeScript · SQLite · Drizzle ORM</sub>
+<p align="center"><sub>
+  Also on GitHub:
+  <a href="https://github.com/ezramathias14-web/Sonora">Sonora</a> ·
+  <a href="https://github.com/ezramathias14-web/SIDEQUEST">SIDEQUEST</a> ·
+  <a href="https://github.com/ezramathias14-web/Hidden-Jakarta">Hidden Jakarta</a> ·
+  <a href="https://github.com/ezramathias14-web/somewhere">Somewhere</a> ·
+  <a href="https://github.com/ezramathias14-web/fundchain">FundChain</a> (fork)
+</sub></p>
 
-### [Rantau](https://github.com/ezramathias14-web/Rantau)
+<img src="./assets/div-04.svg" width="100%" alt="04 The lab" />
 
-A travel discovery site laid out like a magazine, with a catalog of 303 destinations in 115 countries and a trip planner with day-by-day itineraries.
+| Experiment | What it is | Stack |
+| :-- | :-- | :-- |
+| [**Worlds**](https://github.com/ezramathias14-web/Worlds) | 3D world builder: place objects, publish, walk through in first person | `React` `Three.js` `Bun` |
+| [**Hotel Nusantara Tycoon**](https://github.com/ezramathias14-web/hotel-nusantara-tycoon) | Low-poly 3D hotel sim across 8 Indonesian cities | `TypeScript` `Three.js` |
+| [**Rental Empire**](https://github.com/ezramathias14-web/rental-empire) | Car rental business sim in a single HTML file | `HTML` `JavaScript` |
+| [**Aurora Ridge Grand Prix**](https://github.com/ezramathias14-web/aurora-ridge-grand-prix) | Top-down 2D racer: three laps, three rivals, drifting | `TypeScript` |
+| [**Anagram Alchemy**](https://github.com/ezramathias14-web/Anagram-alchemy) | 90-second word game with combos and a golden letter | `TypeScript` |
+| [**Nonogram Solver**](https://github.com/ezramathias14-web/nonogram-solver) | Deterministic solver in one dependency-free file | `TypeScript` |
+| [**Tiny Spreadsheet**](https://github.com/ezramathias14-web/Tiny-spreadsheet) | Formula evaluator with ranges, error values and cycle detection | `TypeScript` |
+| [**Token Radar**](https://github.com/ezramathias14-web/token-launch-radar) | Ranks pre-token protocols from a snapshot, with a dashboard | `TypeScript` `Node.js` |
+| [**Tiny Checkers Engine**](https://github.com/ezramathias14-web/Tiny-checkers-engine) | Starter bot that plays the biggest capture available | `Python` |
+| [**MTAH 2027 Possession**](https://github.com/ezramathias14-web/mtah2027-possession) | Frame-level ball possession with a three-state Viterbi model | `Python` |
 
-Search runs on SQLite FTS5 over place names, cities, regions, and 938 alternate and local names, with accent normalization, so a place can be found by what locals call it. Trips and saved places live in the database rather than in the browser, and budgets can be set in five currencies. The interface is in Indonesian and English.
+<img src="./assets/div-05.svg" width="100%" alt="05 Loadout" />
 
-<sub>React · TypeScript · Bun · SQLite FTS5 · Drizzle ORM</sub>
+<p align="center">
+  <sub><code>LANGUAGES</code></sub><br />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,py,solidity&theme=dark" alt="TypeScript, JavaScript, Java, Python, Solidity" />
+</p>
+<p align="center">
+  <sub><code>INTERFACE</code></sub><br />
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,threejs&theme=dark" alt="React, HTML, CSS, Tailwind CSS, Three.js" />
+</p>
+<p align="center">
+  <sub><code>BACKEND · RUNTIME</code></sub><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,bun,spring&theme=dark" alt="Node.js, Bun, Spring Boot" />
+</p>
+<p align="center">
+  <sub><code>DATA · TOOLS</code></sub><br />
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github&theme=dark" alt="SQLite, Git, GitHub" />
+</p>
 
-<br>
+<img src="./assets/div-06.svg" width="100%" alt="06 Telemetry" />
 
-## Stack
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ezramathias14-web&background=121315&border=2a2b2e&stroke=2a2b2e&ring=d4573f&fire=d4573f&currStreakNum=ecebe6&sideNums=ecebe6&currStreakLabel=ecebe6&sideLabels=8d8c87&dates=55544f&border_radius=14" alt="GitHub contribution streak" />
+</p>
 
-| Area | What I've used |
-|---|---|
-| Languages | TypeScript, JavaScript, Java, Python, Solidity |
-| Frontend | React, Vite, Tailwind CSS, Three.js, Thymeleaf |
-| Backend | Node.js / Express, Bun, Spring Boot |
-| Data & tools | SQLite, Drizzle ORM, PostgreSQL, Hardhat, ethers, Docker |
+<img src="./assets/div-07.svg" width="100%" alt="07 Contact" />
 
-<br>
+<p align="center">
+  <a href="https://github.com/ezramathias14-web"><img src="https://img.shields.io/badge/GITHUB-ezramathias14--web-18191c?style=flat-square&logo=github&logoColor=ecebe6&labelColor=0e0f10" alt="GitHub profile" /></a>
+</p>
 
-## Other experiments
-
-**Web**<br>
-[JAKTRANS](https://github.com/ezramathias14-web/JAKTRANS): multimodal transit route search for Jakarta<br>
-[Hidden Jakarta](https://github.com/ezramathias14-web/Hidden-Jakarta): an editorial guide to the city's less obvious places<br>
-[Somewhere](https://github.com/ezramathias14-web/somewhere): Jakarta places, found by mood<br>
-[Sonora](https://github.com/ezramathias14-web/Sonora): a personal music library for your own audio files<br>
-[SIDEQUEST](https://github.com/ezramathias14-web/SIDEQUEST): real-world challenges with XP and achievements<br>
-[NOIR Studio](https://github.com/ezramathias14-web/NOIR-Studio): a single-file site for a fictional indie game studio<br>
-[LootPasar](https://github.com/ezramathias14-web/lootpasar): a static marketplace for gaming gear ([live demo](https://ezramathias14-web.github.io/lootpasar/))<br>
-[FundChain](https://github.com/ezramathias14-web/fundchain): student fundraising with donation hashes recorded on-chain
-
-**Games**<br>
-[Worlds](https://github.com/ezramathias14-web/Worlds): a 3D world builder in the browser<br>
-[Hotel Nusantara Tycoon](https://github.com/ezramathias14-web/hotel-nusantara-tycoon): a low-poly hotel management sim across 8 Indonesian cities<br>
-[Rental Empire](https://github.com/ezramathias14-web/rental-empire): a car rental business simulator<br>
-[Aurora Ridge Grand Prix](https://github.com/ezramathias14-web/aurora-ridge-grand-prix): a top-down 2D racer<br>
-[Anagram Alchemy](https://github.com/ezramathias14-web/Anagram-alchemy): a 90-second word game
-
-**Tools**<br>
-[Nonogram Solver](https://github.com/ezramathias14-web/nonogram-solver): a dependency-free nonogram solver in one TypeScript file<br>
-[Token Radar](https://github.com/ezramathias14-web/token-launch-radar): ranks protocols that don't have a token yet<br>
-[MTAH 2027 Possession](https://github.com/ezramathias14-web/mtah2027-possession): frame-level ball possession with a three-state Viterbi model<br>
-[Tiny Checkers Engine](https://github.com/ezramathias14-web/Tiny-checkers-engine): a small checkers-playing engine
-
-<br>
-
-## Contact
-
-GitHub is the best place to reach me. If you want to ask about any of the projects above, open an issue on that repo.
+<p align="center"><sub><code>// questions about a project? open an issue on its repo</code></sub></p>
