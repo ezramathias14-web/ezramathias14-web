@@ -23,7 +23,7 @@
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nodejs,java,spring,python,threejs,git,github,vscode&perline=13" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,tailwind,nodejs,bun,java,spring,python,solidity,threejs,sqlite,git,vscode&perline=16" alt="tech stack" />
 </p>
 
 ---
@@ -32,26 +32,25 @@
 
 | Project | Deskripsi | Stack |
 |---|---|---|
-| [**LootPasar**](https://github.com/ezramathias14-web/lootpasar) · [demo](https://ezramathias14-web.github.io/lootpasar/) | Marketplace jual beli gear gaming | HTML · CSS · JS |
-| [**GBK Arena Experience**](https://github.com/ezramathias14-web/gbk-arena-experience) | Simulasi pemesanan tiket Stadion Utama GBK dengan stadion 3D | Java Spring Boot · Thymeleaf · Three.js |
-| [**FundChain**](https://github.com/ezramathias14-web/fundchain) | Platform fundraising mahasiswa dengan blockchain (Keccak-256 + Sepolia) sebagai bukti integritas donasi | TypeScript |
-| [**MTAH 2027 Possession**](https://github.com/ezramathias14-web/mtah2027-possession) | Deteksi penguasaan bola per-frame dengan model Viterbi tiga state | Python |
+| [**🎫 TourPass**](https://github.com/ezramathias14-web/tourpass) | Tiket wisata resmi anti-calo: setiap tiket adalah NFT (ERC-721) yang terikat NIK, dengan QR dinamis, loket petugas, dan jual-ulang resmi di Polygon Amoy | React · TypeScript · Express · Solidity |
+| [**🏟️ GBK Arena Experience**](https://github.com/ezramathias14-web/gbk-arena-experience) | Simulasi pemesanan tiket Stadion Utama GBK dengan stadion 3D | Java Spring Boot · Thymeleaf · Three.js |
+| [**⚔️ Legends of Eldoria**](https://github.com/ezramathias14-web/Legends-of-Eldoria) | Game RPG teks ala D&D berbahasa Indonesia: 7 ras, 8 kelas, combat turn-based d20, 30 quest bercabang, dan multiplayer sampai 6 pemain | React · TypeScript · SQLite · Drizzle |
+| [**🎬 NOIR Studio**](https://github.com/ezramathias14-web/NOIR-Studio) | Website sinematik dan minimalis untuk studio game indie fiktif, lengkap dengan halaman game, karakter, dan jurnal pengembangan | HTML · CSS · JS |
+| [**🧭 Rantau**](https://github.com/ezramathias14-web/Rantau) | Platform penemuan perjalanan bergaya majalah: 303 destinasi di 115 negara, pencarian global, dan perencana itinerary harian | React · TypeScript · Bun · SQLite |
 
 <details>
 <summary><b>📂 Project lainnya</b></summary>
 <br>
 
 **🌐 Web & App**
+[LootPasar](https://github.com/ezramathias14-web/lootpasar) ·
+[FundChain](https://github.com/ezramathias14-web/fundchain) ·
 [JAKTRANS](https://github.com/ezramathias14-web/JAKTRANS) ·
 [Hidden-Jakarta](https://github.com/ezramathias14-web/Hidden-Jakarta) ·
 [Sonora](https://github.com/ezramathias14-web/Sonora) ·
-[SIDEQUEST](https://github.com/ezramathias14-web/SIDEQUEST) ·
-[Rantau](https://github.com/ezramathias14-web/Rantau) ·
-[tourpass](https://github.com/ezramathias14-web/tourpass) ·
-[NOIR-Studio](https://github.com/ezramathias14-web/NOIR-Studio)
+[SIDEQUEST](https://github.com/ezramathias14-web/SIDEQUEST)
 
 **🎮 Game**
-[Legends-of-Eldoria](https://github.com/ezramathias14-web/Legends-of-Eldoria) ·
 [Worlds](https://github.com/ezramathias14-web/Worlds) ·
 [hotel-nusantara-tycoon](https://github.com/ezramathias14-web/hotel-nusantara-tycoon) ·
 [rental-empire](https://github.com/ezramathias14-web/rental-empire) ·
@@ -59,6 +58,7 @@
 [Anagram-alchemy](https://github.com/ezramathias14-web/Anagram-alchemy)
 
 **🧩 Tools & Algoritma**
+[mtah2027-possession](https://github.com/ezramathias14-web/mtah2027-possession) ·
 [Tiny-checkers-engine](https://github.com/ezramathias14-web/Tiny-checkers-engine) ·
 [Tiny-spreadsheet](https://github.com/ezramathias14-web/Tiny-spreadsheet) ·
 [nonogram-solver](https://github.com/ezramathias14-web/nonogram-solver) ·
