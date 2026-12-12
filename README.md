@@ -77,10 +77,6 @@
   <img src="https://streak-stats.demolab.com?user=ezramathias14-web&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ezramathias14-web&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%" />
-</div>
-
 ---
 
 <div align="center">
